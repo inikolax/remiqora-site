@@ -102,7 +102,7 @@ h1 { margin: 0; font: 800 clamp(2.5rem, 4.5vw, 4rem)/1 var(--display); letter-sp
 .win__bar span { flex: 1; margin-right: 44px; text-align: center; color: var(--mute); font-size: .75rem; }
 .win__body { position: relative; }
 .win__body img.plain { display: block; width: 100%; height: auto; }
-.crop { position: relative; }
+.crop { position: relative; overflow: hidden; }
 .crop img { position: absolute; max-width: none; height: auto; display: block; }
 
 /* the band of bars under the hero (real envelope of the demo track) */
